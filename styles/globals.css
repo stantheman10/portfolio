@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: white;
+  color: black;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: black;
+  color: white;
+}
