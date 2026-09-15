@@ -20,6 +20,38 @@ export default function Experience() {
       {/* Timeline Container */}
       <div className="mt-24 max-w-4xl space-y-20">
         {/* Job 1 */}
+
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6 }}
+          viewport={{ once: true }}
+        >
+          <div className="flex flex-col md:flex-row md:justify-between md:items-start">
+            <div>
+              <h2 className="text-2xl font-semibold">Fullstack Developer</h2>
+              <p className="text-black/60 mt-1">Endure Technology Solutions</p>
+            </div>
+
+            <span className="text-black/50 text-sm mt-2 md:mt-0">
+              April 2026 — present
+            </span>
+          </div>
+
+          <ul className="mt-6 space-y-4 text-black/70 leading-relaxed">
+            <li>• Developed Fullstack Applications using Next.js</li>
+            <li>• Implemented secure JWT authentication using Better Auth.</li>
+            <li>
+              • Implementied White labelling Logic to host multiple clients on a
+              single application.
+            </li>
+            <li>• Integrated third-party APIs and services.</li>
+            <li>
+              • Designed and managed Prisma database schemas and migrations
+            </li>
+          </ul>
+        </motion.div>
+
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -35,7 +67,7 @@ export default function Experience() {
             </div>
 
             <span className="text-black/50 text-sm mt-2 md:mt-0">
-              Dec 2025 — Present
+              Dec 2025 — March 2026
             </span>
           </div>
 
