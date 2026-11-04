@@ -59,7 +59,12 @@ Maintain a reliable digital record of the match`,
     solution:
       "Designed a lightweight mobile-first inventory system with real-time tracking, sales reporting, and user-friendly interface.",
     tech: ["React Native", "Firebase", "TypeScript"],
-    images: ["/projects/IronBunkerApp.jpg"],
+    images: [
+      "/projects/bunker-inventoy.jpg",
+      "/projects/bunker-add.jpg",
+      "/projects/bunker-sale.jpg",
+      "/projects/bunker-revenue.jpg",
+    ],
   },
   {
     title: "Movie Shelf",
