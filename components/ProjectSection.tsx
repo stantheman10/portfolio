@@ -1,12 +1,12 @@
 "use client";
 
 import { motion } from "framer-motion";
-import Image from "next/image";
+import { Carousel, Card } from "@/components/ui/apple-cards-carousel";
 
 type ProjectSectionProps = {
   title: string;
   description: string;
-  image?: string;
+  images?: string[];
   problem: string;
   solution: string;
   tech: string[];
@@ -16,7 +16,7 @@ type ProjectSectionProps = {
 export default function ProjectSection({
   title,
   description,
-  image,
+  images,
   problem,
   solution,
   tech,
@@ -37,14 +37,27 @@ export default function ProjectSection({
 
         <p className="mt-6 text-lg text-black/60 max-w-3xl">{description}</p>
 
-        {image && (
+        {images && images.length > 0 && (
           <div className="mt-16">
-            <Image
-              src={image}
-              alt={title}
-              width={1200}
-              height={700}
-              className="rounded-3xl border border-black/10"
+            <Carousel
+              items={images.map((src, index) => (
+                <Card
+                  key={src}
+                  index={index}
+                  card={{
+                    src,
+                    title,
+                    category: `Screenshot ${index + 1}`,
+                    content: (
+                      <img
+                        src={src}
+                        alt={title}
+                        className="w-full rounded-3xl object-contain"
+                      />
+                    ),
+                  }}
+                />
+              ))}
             />
           </div>
         )}
