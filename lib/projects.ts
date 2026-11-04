@@ -68,6 +68,7 @@ Maintain a reliable digital record of the match`,
   },
   {
     title: "Movie Shelf",
+    link: "https://movie-shelf-221r.onrender.com",
     description:
       "A movie discovery app with live streaming availability and a personal Watchlist and Watched library, deployed with Docker on Render.",
     problem:
